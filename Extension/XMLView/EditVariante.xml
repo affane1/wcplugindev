@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <group name="woocommerce" numcolumns="12" icon="fas fa-shop" title="WooCommerce">
+            <column name="woo_variation_id" numcolumns="2" order="1000">
+                <widget type="text" fieldname="woo_variation_id" readonly="true" icon="fas fa-hashtag"/>
+            </column>
+            <column name="woo_sku" numcolumns="2" order="1010">
+                <widget type="text" fieldname="woo_sku" maxlength="30" icon="fas fa-barcode"/>
+            </column>
+            <column name="woo_regular_price" display="right" numcolumns="2" order="1020">
+                <widget type="money" decimal="2" fieldname="woo_regular_price" icon="fas fa-euro-sign"/>
+            </column>
+            <column name="woo_sale_price" display="right" numcolumns="2" order="1030">
+                <widget type="money" decimal="2" fieldname="woo_sale_price" icon="fas fa-tag"/>
+            </column>
+            <column name="woo_manage_stock" numcolumns="2" order="1040">
+                <widget type="checkbox" fieldname="woo_manage_stock" icon="fas fa-boxes"/>
+            </column>
+            <column name="woo_stock_quantity" display="right" numcolumns="2" order="1050">
+                <widget type="number" fieldname="woo_stock_quantity" min="0" icon="fas fa-cubes"/>
+            </column>
+            <column name="woo_weight" display="right" numcolumns="2" order="1060">
+                <widget type="number" fieldname="woo_weight" decimal="3" min="0" icon="fas fa-weight"/>
+            </column>
+            <column name="woo_image" numcolumns="4" order="1070">
+                <widget type="text" fieldname="woo_image" maxlength="255" icon="fas fa-image"/>
+            </column>
+            <column name="woo_last_update" numcolumns="4" order="1080">
+                <widget type="datetime" fieldname="woo_last_update" readonly="true" icon="fas fa-sync"/>
+            </column>
+        </group>
+    </columns>
+</view>
